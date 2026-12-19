@@ -1,0 +1,9 @@
+{
+  "versionCode": 30,
+  "versionName": "0.7.1",
+  "apk": "https://raw.githubusercontent.com/AlexKzntsv1/VoiceProtocol-releases/main/VoiceProtocol-0.7.1-30.apk",
+  "size": 44120025,
+  "sha256": "ff5e862eb6e0ea82a62f39d973b119299fc48ba6b0c53334616a8b92a36017d2",
+  "notes": "Сохранять аудио одним файлом OGG и исправить документацию",
+  "published": "2026-12-19T13:49:27+00:00"
+}
